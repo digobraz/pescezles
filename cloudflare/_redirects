@@ -1,0 +1,19 @@
+# Preložené z .htaccess (Apache). 200 = prepis (URL ostáva), 301 = presmerovanie.
+/blog/svajciarsko-so-psom-low-budget-road-trip /BLOG/SWISS/blog-svajciarsko 200
+/blog/blog-mnaucin /BLOG/old-web/blog-mnaucin 200
+/blog/kauza-fifinka-vrazedna-turistika-a-zlyhanie-statu /BLOG/old-web/blog-fifinka 200
+/blog/cesta-snp-so-psom-pociatok-1-cast /blog-snp-pociatok 200
+/blog/cesta-snp-so-psom-priprava-2-cast /BLOG/old-web/blog-snp-priprava 200
+/blog/cesta-snp-so-psom-vybava-3-cast /BLOG/old-web/blog-snp-vybava 200
+/blog/ako-sa-ochranit-psa-pred-kliestami-zazracna-tabletka-neexistuje /BLOG/old-web/blog-klieste 200
+/vylety/tajna-rajska-zahrada /vylet-rajska-zahrada 200
+/vylety/majdan-okruh-horne-oresany /vylet-majdan 200
+/vylety/prekazka /vylet-prekazka 200
+/ako-sa-ochranit-psa-pred-kliestami-zazracna-tabletka-neexistuje /blog/ako-sa-ochranit-psa-pred-kliestami-zazracna-tabletka-neexistuje 301
+/kauza-fifinka-vrazedna-turistika-a-zlyhanie-statu /blog/kauza-fifinka-vrazedna-turistika-a-zlyhanie-statu 301
+/cesta-snp-so-psom-pociatok-1-cast /blog/cesta-snp-so-psom-pociatok-1-cast 301
+/cesta-snp-so-psom-priprava-2-cast /blog/cesta-snp-so-psom-priprava-2-cast 301
+/cesta-snp-so-psom-vybava-3-cast /blog/cesta-snp-so-psom-vybava-3-cast 301
+/tajna-rajska-zahrada /vylety/tajna-rajska-zahrada 301
+/majdan-okruh-horne-oresany /vylety/majdan-okruh-horne-oresany 301
+/prekazka /vylety/prekazka 301
