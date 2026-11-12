@@ -1,5 +1,10 @@
 {
   "name": "pescezles",
   "compatibility_date": "2026-11-01",
-  "assets": { "directory": "./dist", "html_handling": "auto-trailing-slash" }
+  "assets": { "directory": "./dist", "html_handling": "auto-trailing-slash" },
+  // Trasy na existujúce proxované A záznamy zóny — žiadna zmena DNS netreba.
+  "routes": [
+    { "pattern": "pescezles.sk/*", "zone_name": "pescezles.sk" },
+    { "pattern": "www.pescezles.sk/*", "zone_name": "pescezles.sk" }
+  ]
 }
